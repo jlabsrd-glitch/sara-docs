@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SARA</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --bg: #0d0d14; --surface: #1e1e30; --border: rgba(255,255,255,0.08); --accent: #6366f1; --accent2: #818cf8; --text: #e5e5f0; --text-sub: #9090aa; --green: #22d3a0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+    nav { background: rgba(13,13,20,0.9); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); padding: 0 32px; display: flex; align-items: center; justify-content: space-between; height: 56px; position: sticky; top: 0; z-index: 100; }
+    .nav-brand { font-weight: 700; font-size: 18px; color: var(--text); text-decoration: none; }
+    .nav-brand span { color: var(--accent2); }
+    .container { max-width: 720px; margin: 0 auto; padding: 60px 32px 80px; }
+    .eyebrow { font-size: 12px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--accent2); margin-bottom: 10px; }
+    h1 { font-size: 36px; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 8px; }
+    .last-updated { font-size: 13px; color: var(--text-sub); margin-bottom: 48px; }
+    h2 { font-size: 20px; font-weight: 700; margin: 36px 0 12px; color: var(--text); }
+    p { font-size: 15px; color: var(--text-sub); margin-bottom: 14px; }
+    .highlight-box { background: rgba(34,211,160,0.08); border: 1px solid rgba(34,211,160,0.2); border-radius: 10px; padding: 20px 24px; margin: 32px 0; }
+    .highlight-box p { color: var(--text); margin: 0; font-size: 16px; }
+    ul { padding-left: 20px; margin-bottom: 14px; }
+    ul li { font-size: 15px; color: var(--text-sub); margin-bottom: 6px; }
+    .check { color: var(--green); font-weight: 600; }
+    footer { border-top: 1px solid var(--border); padding: 24px 32px; font-size: 13px; color: var(--text-sub); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    footer a { color: var(--accent2); text-decoration: none; }
+    @media (max-width: 600px) { .container { padding: 40px 16px 60px; } }
+  </style>
+</head>
+<body>
+<nav>
+  <a class="nav-brand" href="index.html">S<span>ARA</span></a>
+</nav>
+
+<div class="container">
+  <div class="eyebrow">Legal</div>
+  <h1>Privacy Policy</h1>
+  <p class="last-updated">Last updated: April 2026</p>
+
+  <div class="highlight-box">
+    <p>🔒 <strong>Short version:</strong> SARA collects absolutely nothing. No data ever leaves your device. There are no servers, no accounts, no telemetry.</p>
+  </div>
+
+  <h2>1. Data Collection</h2>
+  <p>SARA does not collect, transmit, or store any personal data on remote servers. There are no servers.</p>
+  <p>All data created within SARA — including chat history, knowledge base documents, notes, code, and configuration — is stored exclusively on your local machine in:</p>
+  <ul>
+    <li>The application's data directory (<code>%APPDATA%/com.sara.desktop/</code> on Windows)</li>
+    <li>Your browser's localStorage (for conversation history, preferences)</li>
+  </ul>
+
+  <h2>2. Network Connections</h2>
+  <p>SARA makes the following and only the following outbound network connections, all of which are optional and user-initiated:</p>
+  <ul>
+    <li><span class="check">①</span> <strong>Ollama API</strong> — <code>127.0.0.1:11434</code> (local loopback only, never the internet)</li>
+    <li><span class="check">②</span> <strong>Update check</strong> — <code>api.github.com</code> to check if a newer version exists. Only version metadata is fetched (no identifiers sent). Can be disabled in Settings.</li>
+    <li><span class="check">③</span> <strong>GitHub Sync</strong> — only when you explicitly click "Backup" or "Restore". Uses your own Personal Access Token to your own private repository.</li>
+    <li><span class="check">④</span> <strong>Tectonic download</strong> — only when you click "Install Tectonic" in PaperSpace. Downloads from GitHub releases.</li>
+  </ul>
+  <p>There are no background connections, no analytics endpoints, no crash reporting servers, no CDN calls.</p>
+
+  <h2>3. Telemetry and Analytics</h2>
+  <p>SARA has <strong>zero telemetry</strong>. We do not know:</p>
+  <ul>
+    <li>How many people use SARA</li>
+    <li>Which features are used</li>
+    <li>How long you use the app</li>
+    <li>What errors occur on your machine</li>
+    <li>Your IP address, device ID, or any identifier</li>
+  </ul>
+  <p>Crash logs are stored locally on your device only (<code>%APPDATA%/com.sara.desktop/crash.log</code>) and are never transmitted anywhere.</p>
+
+  <h2>4. Third-Party Services</h2>
+  <p>SARA integrates with the following optional third-party services, all at your explicit direction:</p>
+  <ul>
+    <li><strong>Ollama</strong> — A local AI server you install on your own machine. No data leaves your machine via Ollama.</li>
+    <li><strong>GitHub</strong> — Used only for the sync feature (optional) and update checks. Subject to <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noreferrer">GitHub's Privacy Policy</a>.</li>
+  </ul>
+
+  <h2>5. Children's Privacy</h2>
+  <p>SARA does not knowingly collect any personal information from children under 13. Since SARA collects no personal information from anyone, this is inherently satisfied.</p>
+
+  <h2>6. Changes to This Policy</h2>
+  <p>If this policy changes, a new version will be published at this URL and noted in the release changelog.</p>
+
+  <h2>7. Contact</h2>
+  <p>Questions about privacy? Open an issue on <a href="https://github.com/jlabsrd-glitch/SARA/issues" target="_blank" rel="noreferrer">GitHub</a>.</p>
+</div>
+
+<footer>
+  <span>© 2026 SARA Technologies</span>
+  <div style="display:flex;gap:20px;">
+    <a href="index.html">Home</a>
+    <a href="terms.html">Terms of Service</a>
+    <a href="https://github.com/jlabsrd-glitch/SARA">GitHub</a>
+  </div>
+</footer>
+</body>
+</html>
